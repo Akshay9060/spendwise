@@ -2,7 +2,7 @@
 
 A personal finance web app with user authentication, expense CRUD, category charts, and Docker deployment.
 
-![SpendWise Dashboard Placeholder](https://via.placeholder.com/1200x600.png?text=SpendWise+Dashboard+Screenshot+Here)
+![dashboard](https://github.com/Akshay9060/spendwise/assets/12345678/abcdef12-3456-7890-abcd-ef1234567890)
 
 ## 🌐 Live Demo
 **View the live app here:** [https://spendwise-3xyk.onrender.com] 
