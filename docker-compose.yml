@@ -1,0 +1,34 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: spendwise
+      POSTGRES_PASSWORD: spendwise_pw
+      POSTGRES_DB: spendwise
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U spendwise"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  web:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SECRET_KEY: change-this-in-production
+      DATABASE_URL: postgresql://spendwise:spendwise_pw@db:5432/spendwise
+    ports:
+      - "5000:5000"
+
+volumes:
+  pgdata:
