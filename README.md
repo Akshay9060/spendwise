@@ -1,19 +1,30 @@
 # 💰 SpendWise — Full-Stack Expense Tracker
 
-A personal finance web app with user authentication, expense CRUD,
-category charts, and Docker deployment.
+A personal finance web app with user authentication, expense CRUD, category charts, and Docker deployment.
 
-## Tech Stack
-- **Backend:** Python, Flask, SQLAlchemy, Flask-Login
-- **Database:** SQLite (dev) / PostgreSQL (Docker)
-- **Frontend:** HTML, CSS, JavaScript, Chart.js
-- **DevOps:** Docker, Docker Compose
+![SpendWise Dashboard Placeholder](https://via.placeholder.com/1200x600.png?text=SpendWise+Dashboard+Screenshot+Here)
+
+## 🌐 Live Demo
+**View the live app here:** [https://spendwise-3xyk.onrender.com] 
+
+## ✨ Features
+- 🔐 **User Authentication:** Secure registration and login with hashed passwords (Werkzeug).
+- 💸 **Expense CRUD:** Add, edit, and delete expenses with real-time UI updates.
+- 📊 **Interactive Charts:** Visualize spending by category (Doughnut chart) and monthly trends (Line chart) using Chart.js.
+- 🛡️ **Security:** CSRF protection on all forms and API endpoints.
+- 📱 **Responsive UI:** Clean, modern design that works on desktop and mobile.
+- 🐳 **Dockerized:** Fully containerized for easy deployment with PostgreSQL.
+
+## 🛠️ Tech Stack
+- **Backend:** Python 3.11, Flask, SQLAlchemy, Flask-Login
+- **Database:** PostgreSQL (Production) / SQLite (Local dev)
+- **Frontend:** HTML5, CSS3, Vanilla JavaScript, Chart.js
+- **DevOps:** Docker, Docker Compose, Render (Deployment)
 - **Security:** Password hashing, CSRF protection, session auth
 
-## Local Run (SQLite)
+## 🚀 Local Development
 
+### 1. Clone the repository
 ```bash
-python -m venv venv
-source venv/bin/activate          # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-python run.py
+git clone https://github.com/Akshay9060/spendwise.git
+cd spendwise
